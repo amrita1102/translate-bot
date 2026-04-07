@@ -1,0 +1,88 @@
+:root {
+    font-family: Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body, html {
+    margin: 10;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+    background: url('/static/background.jpg') no-repeat center center fixed opacity(0.5);
+    background-size: cover;
+    color: #111;
+}
+
+.page-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+}
+
+.input-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 15px 35px rgba(30, 80, 170, 0.2);
+    min-width: 800px;
+}
+
+.input-wrapper {
+    position: relative;
+    margin-top: 15px;
+    width: 100%;
+}
+
+input.center-input {
+    width: 100%;
+    padding: 12px 44px 12px 14px;
+    font-size: 16px;
+    border: 1px solid #c4d2ea;
+    border-radius: 8px;
+}
+
+.mic-btn {
+    position: absolute;
+    right: 8px;
+    top: 10%;
+    transform: translateY(-50%);
+    border: none;
+    background: none;
+    color: #3367d6;
+    font-size: 40px;
+    cursor: pointer;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mic-btn:hover {
+    color: #254fa1;
+}
+
+button {
+    margin-top: 12px;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #3367d6;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #254fa1;
+}
+
+#result {
+    margin-top: 15px;
+    color: #333;
+}
